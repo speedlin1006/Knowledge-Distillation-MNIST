@@ -1,0 +1,4 @@
+# Install the CUDA build of torch first. See README.md.
+torch==2.11.0
+numpy==2.2.6
+matplotlib==3.10.3

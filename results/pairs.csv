@@ -1,0 +1,4 @@
+seed,teacher_errors,baseline_errors,distilled_errors,baseline_pct,distilled_pct,delta_pp,delta_errors,relative_error_drop_pct,fixed,newly_wrong,both_wrong,both_correct
+42,79,147,84,98.53,99.16,0.63,-63,42.857142857142854,86,23,61,9830
+43,75,134,102,98.66,98.98,0.32,-32,23.880597014925375,69,37,65,9829
+44,76,147,91,98.53,99.09,0.56,-56,38.095238095238095,83,27,64,9826
